@@ -48,17 +48,17 @@
       "date": "2026-11-21",
       "opponent": "BIARRITZ GOELANDS 1",
       "home": true,
-      "status": "upcoming",
-      "result": null,
-      "score": null
+      "status": "played",
+      "result": "V",
+      "score": "8-4"
     },
     {
       "date": "2026-12-05",
       "opponent": "LE MANS SARTHE TT 2",
       "home": false,
-      "status": "upcoming",
-      "result": null,
-      "score": null
+      "status": "played",
+      "result": "D",
+      "score": "8-6"
     },
     {
       "date": "2026-12-12",
