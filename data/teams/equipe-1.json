@@ -48,17 +48,17 @@
       "date": "2026-11-21",
       "opponent": "CESSON OC 1",
       "home": true,
-      "status": "upcoming",
-      "result": null,
-      "score": null
+      "status": "played",
+      "result": "V",
+      "score": "8-6"
     },
     {
       "date": "2026-12-05",
       "opponent": "CHARLEVILLE MEZIERES ATT 1",
       "home": false,
-      "status": "upcoming",
-      "result": null,
-      "score": null
+      "status": "played",
+      "result": "D",
+      "score": "8-3"
     },
     {
       "date": "2026-12-12",
