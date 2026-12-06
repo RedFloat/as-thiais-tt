@@ -48,17 +48,17 @@
       "date": "2026-11-20",
       "opponent": "FONTENAYSIENNE US TT 7",
       "home": true,
-      "status": "upcoming",
-      "result": null,
-      "score": null
+      "status": "played",
+      "result": "V",
+      "score": "10-4"
     },
     {
       "date": "2026-12-04",
       "opponent": "ELAN CHEVILLY 1",
       "home": false,
-      "status": "upcoming",
-      "result": null,
-      "score": null
+      "status": "played",
+      "result": "V",
+      "score": "10-4"
     },
     {
       "date": "2026-12-11",
