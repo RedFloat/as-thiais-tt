@@ -48,17 +48,17 @@
       "date": "2026-11-20",
       "opponent": "ELAN CHEVILLY 3",
       "home": false,
-      "status": "upcoming",
-      "result": null,
-      "score": null
+      "status": "played",
+      "result": "V",
+      "score": "15-5"
     },
     {
       "date": "2026-12-04",
       "opponent": "ES VILLIERS 6",
       "home": true,
-      "status": "upcoming",
-      "result": null,
-      "score": null
+      "status": "played",
+      "result": "V",
+      "score": "20-0"
     },
     {
       "date": "2026-12-11",
