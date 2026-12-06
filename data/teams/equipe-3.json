@@ -48,17 +48,17 @@
       "date": "2026-11-21",
       "opponent": "MONTMAGNY-GROSLAY 1",
       "home": false,
-      "status": "upcoming",
-      "result": null,
-      "score": null
+      "status": "played",
+      "result": "D",
+      "score": "9-5"
     },
     {
       "date": "2026-12-05",
       "opponent": "VERSAILLES SCTT 3",
       "home": true,
-      "status": "upcoming",
-      "result": null,
-      "score": null
+      "status": "played",
+      "result": "D",
+      "score": "11-3"
     },
     {
       "date": "2026-12-12",
