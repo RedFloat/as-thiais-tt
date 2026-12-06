@@ -48,17 +48,17 @@
       "date": "2026-11-20",
       "opponent": "ORMESSON US 3",
       "home": true,
-      "status": "upcoming",
-      "result": null,
-      "score": null
+      "status": "played",
+      "result": "V",
+      "score": "11-3"
     },
     {
       "date": "2026-12-04",
       "opponent": "FRESNES AASF 2",
       "home": false,
-      "status": "upcoming",
-      "result": null,
-      "score": null
+      "status": "played",
+      "result": "V",
+      "score": "12-2"
     },
     {
       "date": "2026-12-11",
