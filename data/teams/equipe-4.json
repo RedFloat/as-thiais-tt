@@ -48,17 +48,17 @@
       "date": "2026-11-21",
       "opponent": "SAINT GRATIEN 2",
       "home": false,
-      "status": "upcoming",
-      "result": null,
-      "score": null
+      "status": "played",
+      "result": "D",
+      "score": "14-0"
     },
     {
       "date": "2026-12-05",
       "opponent": "MONTREUIL ES 1",
       "home": true,
-      "status": "upcoming",
-      "result": null,
-      "score": null
+      "status": "played",
+      "result": "V",
+      "score": "13-1"
     },
     {
       "date": "2026-12-12",
