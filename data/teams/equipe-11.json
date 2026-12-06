@@ -40,25 +40,25 @@
       "date": "2026-11-06",
       "opponent": "BRY PSC 5",
       "home": false,
-      "status": "upcoming",
-      "result": null,
-      "score": null
+      "status": "played",
+      "result": "N",
+      "score": "10-10"
     },
     {
       "date": "2026-11-20",
       "opponent": "PERREUX APP 6",
       "home": true,
-      "status": "upcoming",
-      "result": null,
-      "score": null
+      "status": "played",
+      "result": "D",
+      "score": "14-6"
     },
     {
       "date": "2026-12-04",
       "opponent": "FRESNES AASF 5",
       "home": false,
-      "status": "upcoming",
-      "result": null,
-      "score": null
+      "status": "played",
+      "result": "D",
+      "score": "13-7"
     },
     {
       "date": "2026-12-11",
