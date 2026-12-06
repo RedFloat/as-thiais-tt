@@ -48,17 +48,17 @@
       "date": "2026-11-20",
       "opponent": "TT VINCENNOIS 7",
       "home": false,
-      "status": "upcoming",
-      "result": null,
-      "score": null
+      "status": "played",
+      "result": "D",
+      "score": "16-4"
     },
     {
       "date": "2026-12-04",
       "opponent": "CACHAN CO 3",
       "home": true,
-      "status": "upcoming",
-      "result": null,
-      "score": null
+      "status": "played",
+      "result": "D",
+      "score": "12-8"
     },
     {
       "date": "2026-12-11",
